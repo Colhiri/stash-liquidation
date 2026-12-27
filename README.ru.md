@@ -8,17 +8,18 @@
 
 | SPT | Stash Liquidation | Обязательная версия UI Fixes | Папка сервера |
 | --- | --- | --- | --- |
-| 4.1.6 (EFT 0.16.9.5.40743) | 1.2.0 | [6.0.4](https://github.com/tyfon7/UIFixes/releases/tag/v6.0.4) | `SPT_Runtime` |
+| 4.1.7 (EFT 0.16.9.5.40743) | 1.2.1 | [6.0.4](https://github.com/tyfon7/UIFixes/releases/tag/v6.0.4) / [6.0.5](https://github.com/tyfon7/UIFixes/releases/tag/v6.0.5) | `SPT_Runtime` |
+| 4.1.6 (EFT 0.16.9.5.40743) | [1.2.0](https://github.com/Colhiri/stash-liquidation/releases/tag/v1.2.0) | [6.0.4](https://github.com/tyfon7/UIFixes/releases/tag/v6.0.4) | `SPT_Runtime` |
 | 4.0.13 (EFT 0.16.9.40087) | [1.1.7](https://github.com/Colhiri/stash-liquidation/releases/tag/v1.1.7) | [5.3.9](https://github.com/tyfon7/UIFixes/releases/tag/v5.3.9) | `SPT` |
 
-Скачивайте архив для своей версии SPT. При русском языке игры меню мода, уведомления и новые письма будут на русском. При остальных языках игры используется английский.
+Выберите версию мода для своей сборки SPT. При русском языке игры меню мода, уведомления и новые письма будут на русском. При остальных языках игры используется английский.
 
 ## Установка
 
 1. Закройте игру и остановите сервер SPT.
 2. Установите версию UI Fixes из таблицы.
-3. Скачайте ZIP для своей версии SPT из [раздела релизов](https://github.com/Colhiri/stash-liquidation/releases).
-4. Распакуйте ZIP в корень SPT с `EscapeFromTarkov.exe`. Объедините `BepInEx` и папку сервера из архива с существующими.
+3. Возьмите клиентскую и серверную DLL из одного [релиза](https://github.com/Colhiri/stash-liquidation/releases).
+4. Скопируйте папки `BepInEx` и `SPT_Runtime` (для 4.0.13 — `SPT`) в папку с `EscapeFromTarkov.exe`. При обновлении объедините папки и замените обе DLL мода.
 5. Запустите сервер и игру.
 
 ## Продажа
@@ -38,6 +39,6 @@
 
 ## Удаление
 
-Закройте игру и остановите сервер. Удалите `BepInEx/plugins/StashLiquidation` и папку мода в `SPT_Runtime/user/mods` для 4.1.6 или в `SPT/user/mods` для 4.0.13.
+Закройте игру и остановите сервер. Удалите `BepInEx/plugins/StashLiquidation` и папку мода в `SPT_Runtime/user/mods` для 4.1.6 и 4.1.7 или в `SPT/user/mods` для 4.0.13.
 
 [Инструкция по сборке](README.md#build) · [Лицензия MIT](LICENSE)

@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace StashLiquidation;
 
-[BepInPlugin("com.colhirux.stashliquidation", "ColhiruX-StashLiquidation", "1.2.0")]
+[BepInPlugin("com.colhirux.stashliquidation", "ColhiruX-StashLiquidation", "1.2.1")]
 [BepInProcess("EscapeFromTarkov.exe")]
 [BepInDependency("com.SPT.core")]
 [BepInDependency("com.tyfon.uifixes", "6.0.4")]
